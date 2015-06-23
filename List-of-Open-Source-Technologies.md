@@ -4,3 +4,5 @@
 * Bootstrap
 
 # Server Side
+* Openshift
+* Tomcat
