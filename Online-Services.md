@@ -2,6 +2,9 @@
 Source code repository
 * https://github.com/42sixsolutions/claire
 
+# Website
+* http://42sixsolutions.github.io/claire
+
 # Travis CI
 Continuos integration
 * https://travis-ci.org/42sixsolutions/claire
