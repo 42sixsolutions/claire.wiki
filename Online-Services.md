@@ -12,3 +12,7 @@ Continuos integration
 # OpenShift
 Hosting
 * https://openshift.redhat.com/app/console/domain/42six
+
+# Google Analytics
+Viewing Analytics
+* https://www.google.com/analytics/web/?hl=en#report/visitors-overview/a22893153w100258305p104120851/
