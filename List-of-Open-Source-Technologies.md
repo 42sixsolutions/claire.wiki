@@ -2,6 +2,7 @@
 * jQuery
 * AngularJS
 * Bootstrap
+* Bower
 
 # Server Side
 * Openshift
