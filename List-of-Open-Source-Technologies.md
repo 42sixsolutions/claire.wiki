@@ -1,6 +1,7 @@
 # Client Side
 * jQuery
 * AngularJS
+* Trianglify
 * Bower
 
 # Server Side
