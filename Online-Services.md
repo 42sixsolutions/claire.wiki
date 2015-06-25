@@ -6,7 +6,7 @@ Source code repository
 * http://42sixsolutions.github.io/claire
 
 # Travis CI
-Continuos integration
+Continuous integration
 * https://travis-ci.org/42sixsolutions/claire
 
 # OpenShift
