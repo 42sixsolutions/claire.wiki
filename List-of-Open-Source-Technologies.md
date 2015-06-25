@@ -6,3 +6,6 @@
 # Server Side
 * Openshift
 * Tomcat
+* Maven
+* Travis CI
+* Jenkins
