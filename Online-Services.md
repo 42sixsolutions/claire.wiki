@@ -16,3 +16,7 @@ Hosting
 # Google Analytics
 Viewing Analytics
 * https://www.google.com/analytics/web/?hl=en#report/visitors-overview/a22893153w100258305p104120851/
+
+# NewRelic
+Continous Monitoring
+* https://rpm.newrelic.com/accounts/410707/applications
